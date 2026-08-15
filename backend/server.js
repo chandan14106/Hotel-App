@@ -1,4 +1,4 @@
-require("./config/dns");
+require("./src/config/dns");
 
 const mongoose = require("mongoose");
 require("dotenv").config();
